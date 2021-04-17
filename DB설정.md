@@ -4,10 +4,21 @@
 
 ## 유니코드 설정
 
-	sudo vi /etc/my.cnf.d/client.cnf 
-	sudo vi /etc/my.cnf.d/mysql-clients.cnf 
-	sudo vi /etc/my.cnf.d/server.cnf
-	sudo vi /etc/my.cnf.d/mariadb-server.cnf 
+	sudo vi /etc/my.cnf.d/client.cnf
+
+
+sudo vi /etc/my.cnf.d/mysql-clients.cnf
+	[mysql]
+	default-character-set=utf8
+	[mysqldump]
+	default-character-set=utf8
+ 
+
+sudo vi /etc/my.cnf.d/mariadb-server.cnf 
+	[mysqld]
+	collation-server = utf8_unicode_ci
+	init-connect='SET NAMES utf8'
+	character-set-server = utf8
 
 
 ## 유져생성
