@@ -4,7 +4,12 @@
 
 ## 유니코드 설정
 
-	sudo vi /etc/my.cnf.d/client.cnf
+sudo vi /etc/my.cnf.d/client.cnf
+
+
+	[client]
+	default-character-set=utf8
+
 
 
 sudo vi /etc/my.cnf.d/mysql-clients.cnf
