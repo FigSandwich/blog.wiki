@@ -1,4 +1,4 @@
-`
+```th:each="blogVo : ${msg}"
 
 th:each="blogVo : ${msg}"
 
