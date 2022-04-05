@@ -5,6 +5,8 @@ FROM maven:3.8.4-openjdk-8
 COPY start-server.sh run-server.sh  
   
 ENTRYPOINT ["/bin/bash"]  
+  
+CMD ["run-server.sh"]
 
 
 ## 쉘 스크립트 파일 작성
