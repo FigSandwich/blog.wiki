@@ -62,3 +62,18 @@ password-db = passwd
 
 
 
+## 시작
+
+`
+svnserve -d -r ~/svn/
+`  
+
+## 동작 확인
+  
+`
+svn info svn://localhost/blog2
+`
+  
+## 업데이트
+
+svn update ~/svn/blog2/
