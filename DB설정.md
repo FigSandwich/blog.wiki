@@ -26,7 +26,7 @@ flush privileges
 `
   
 ## 테이블
-`
+
 CREATE TABLE 'TB_MESSAGE' (
   'MSGNO' int(10) NOT NULL AUTO_INCREMENT,
   'NAME' varchar(100) DEFAULT NULL,
@@ -36,6 +36,6 @@ CREATE TABLE 'TB_MESSAGE' (
   'DATE' varchar(100) DEFAULT NULL,
   PRIMARY KEY ('MSGNO')
 ) ENGINE=InnoDB AUTO_INCREMENT=13 DEFAULT CHARSET=utf8mb4;
-`
+
 
 
