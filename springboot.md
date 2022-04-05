@@ -34,4 +34,4 @@ java -jar /root/blog-0.0.1-SNAPSHOT.jar
 
 
 ## 실행 
-sudo sh springboot-server-start.sh 
+`sudo sh springboot-server-start.sh `
