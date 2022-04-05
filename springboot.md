@@ -21,6 +21,7 @@ mvn -f /home/park/svn/blog2/blog_blog/ clean install
 sudo docker build -t pjh603/maven:3.8.4-openjdk8 .  
 sudo docker run -p 8081:8081 -it -v /home/park/svn/blog2/blog_blog/target/:/root pjh603/maven:3.8.4-openjdk8 
 
+
 ***
 
 vi start-server.sh  
