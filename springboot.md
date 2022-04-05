@@ -8,7 +8,7 @@ COPY start-server.sh run-server.sh
 ENTRYPOINT ["/bin/bash"]  
 
 
-\## 쉘 스크립트 파일 작성
+\ ## 쉘 스크립트 파일 작성
   
 #!/bin/bash
 
