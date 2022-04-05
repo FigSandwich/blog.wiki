@@ -14,15 +14,17 @@ sudo docker exec -it c6ef13b3ec25 /bin/bash
 `
 yum install subversion
 `
+  
 `
 mkdir ~/svn
 `
+  
 `
 cd ~/svn
 `
-
+  
 svnadmin create --fs-type fsfs blog
-
+  
 ***
 `
 vi ~/svn/blog/conf/authz
@@ -35,20 +37,22 @@ usergroup = park
 *=rw
 [repository:/blog]
 @usergroup=rw
-
+  
 ***
-
+  
 `
 vi ~/svn/blog/conf/passwd
 `
-
+  
 [users]
 park = asd123
-
+  
 ***
+  
 `
 vi ~/svn/blog/conf/svnserve.conf
 `
+   
 [general]
 anon-access = none
 auth-access = write
