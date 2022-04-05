@@ -5,22 +5,26 @@
 `
 sudo docker pull pjh603/mariadb
 `
+  
 `
 sudo docker run --name pjh603/mariadb -e MYSQL_ROOT_PASSWORD=1234 -d -p 3306:3306 -dit --restart unless-stopped mariadb
 `
-
+  
 ## 유져생성
-
+  
 ## DB 생성 및 권한부여
 `
 create user 'blog'@'%' identified by 'asd123';
 `
+  
 `
 grant all privileges on blog.* to 'asd123'@'%';
 `
+  
 `
 flush privileges
 `
+  
 ## 테이블
 
 CREATE TABLE `TB_MESSAGE` (
