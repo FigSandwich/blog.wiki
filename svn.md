@@ -1,11 +1,13 @@
 ## centos 컨테이너 설치 및 접근
-
+  
 `
 sudo docker pull centos
 `
+  
 `
 docker run -it --net=host --name=docker-centos centos:latest /bin/bash
 `
+   
 `
 sudo docker exec -it c6ef13b3ec25 /bin/bash
 `
