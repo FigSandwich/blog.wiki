@@ -24,9 +24,9 @@ cd ~/svn
 svnadmin create --fs-type fsfs blog
 
 ***
-
-~/svn/blog/conf/authz
-
+`
+vi ~/svn/blog/conf/authz
+`
 [aliases]
 [groups]
 usergroup = park
@@ -38,17 +38,17 @@ usergroup = park
 
 ***
 
-
-~/svn/blog/conf/passwd
-
+`
+vi ~/svn/blog/conf/passwd
+`
 
 [users]
 park = asd123
 
 ***
-
-~/svn/blog/conf/svnserve.conf
-
+`
+vi ~/svn/blog/conf/svnserve.conf
+`
 [general]
 anon-access = none
 auth-access = write
