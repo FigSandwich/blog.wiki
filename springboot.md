@@ -10,32 +10,14 @@ ENTRYPOINT ["/bin/bash"]
 
 ## 쉘 스크립트 파일 작성
   
-\#!/bin/bash
+## 쉘 스크립트 파일 작성
+  
+#!/bin/bash
 
-# clone git
-
-svn update /home/park/svn/blog2/
-
-
-# move
-
-#cd /home/park/svn/blog2/blog_blog/
-
-
-# build
-
-mvn -f /home/park/svn/blog2/blog_blog/ clean install
-
-
-# docker build
-
-sudo docker build -t pjh603/maven:3.8.4-openjdk8 .
-
-
-# docker run
-
-sudo docker run -p 8081:8081 -it -v /home/park/svn/blog2/blog_blog/target/:/root pjh603/maven:3.8.4-openjdk8
-
+svn update /home/park/svn/blog2/  
+mvn -f /home/park/svn/blog2/blog_blog/ clean install  
+sudo docker build -t pjh603/maven:3.8.4-openjdk8 .  
+sudo docker run -p 8081:8081 -it -v /home/park/svn/blog2/blog_blog/target/:/root pjh603/maven:3.8.4-openjdk8 
 
 
 
