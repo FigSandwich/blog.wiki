@@ -32,13 +32,13 @@ vi ~/svn/blog/conf/authz
   
 [aliases]
   
-[groups]
+[groups]  
 usergroup = park
   
-[/]
-*=rw
-[repository:/blog]
-@usergroup=rw
+[/]  
+*=rw  
+[repository:/blog]  
+@usergroup=rw  
   
 ***
   
@@ -46,8 +46,7 @@ usergroup = park
 vi ~/svn/blog/conf/passwd
 `
   
-[users]
-  
+[users]  
 park = asd123
   
 ***
