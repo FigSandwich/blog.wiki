@@ -23,16 +23,18 @@ mkdir ~/svn
 cd ~/svn
 `
   
-svnadmin create --fs-type fsfs blog
+`svnadmin create --fs-type fsfs blog`
   
 ***
 `
 vi ~/svn/blog/conf/authz
 `
+  
 [aliases]
+  
 [groups]
 usergroup = park
-
+  
 [/]
 *=rw
 [repository:/blog]
@@ -45,6 +47,7 @@ vi ~/svn/blog/conf/passwd
 `
   
 [users]
+  
 park = asd123
   
 ***
@@ -53,10 +56,10 @@ park = asd123
 vi ~/svn/blog/conf/svnserve.conf
 `
    
-[general]
-anon-access = none
-auth-access = write
-password-db = passwd
+[general]  
+anon-access = none  
+auth-access = write  
+password-db = passwd  
 
 
 
