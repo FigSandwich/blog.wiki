@@ -1,42 +1,53 @@
+## centos 컨테이너 설치 및 접근
+
+`
 sudo docker pull centos
-
+`
+`
 docker run -it --net=host --name=docker-centos centos:latest /bin/bash
-
+`
+`
 sudo docker exec -it c6ef13b3ec25 /bin/bash
+`
 
+## 패키지 설치 및 설정
+`
 yum install subversion
-
+`
+`
 mkdir ~/svn
-
+`
+`
 cd ~/svn
+`
 
-svnadmin create --fs-type fsfs 저장소명
+svnadmin create --fs-type fsfs blog
 
 ***
 
-~/svn/저장소명/conf/authz
+~/svn/blog/conf/authz
 
 [aliases]
 [groups]
-usergroup = 사용자,사용자
+usergroup = park
 
 [/]
 *=rw
-[repository:/저장소명]
+[repository:/blog]
 @usergroup=rw
 
 ***
 
 
-~/svn/저장소명/conf/passwd
+~/svn/blog/conf/passwd
 
 
 [users]
-사용자 = 비밀번호
+park = asd123
 
 ***
 
-~/svn/저장소명/conf/svnserve.conf
+~/svn/blog/conf/svnserve.conf
 
 [general]
 anon-access = none
