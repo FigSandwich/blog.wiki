@@ -7,8 +7,9 @@
 같은 도메인을 사용하는 https 서버와의 충돌로 인한 요청 오류(서버 중지) 
 -> 60초 간격으로 응답코드 200 수신여부 체크 후 실패시 컨테이너 재시작 스크립트 작성
 
-#!/bin/bash
 `
+#!/bin/bash
+
 while : 
 do
         NUM1=$(curl -s -o /dev/null -I -w "%{http_code}" http://figsandwich.asuscomm.com)
